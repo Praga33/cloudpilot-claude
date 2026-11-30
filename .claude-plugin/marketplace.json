@@ -1,0 +1,12 @@
+{
+  "name": "cloudpilot",
+  "description": "Deploy apps you build with Claude Code to your own Google Cloud with CloudPilot.",
+  "owner": { "name": "CloudPilot", "url": "https://cloud-pilot.net" },
+  "plugins": [
+    {
+      "name": "cloudpilot",
+      "source": "./plugins/cloudpilot",
+      "description": "Deploy the current project to your own Google Cloud (Cloud Run) with one sentence, and get offered a deploy after each commit or push."
+    }
+  ]
+}

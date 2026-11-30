@@ -1,0 +1,13 @@
+{
+  "description": "After Claude commits, pushes or merges in a project CloudPilot deploys, offer to deploy the new commits.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": "sh", "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/launch.sh", "--claude-code-hook"], "timeout": 15 }
+        ]
+      }
+    ]
+  }
+}

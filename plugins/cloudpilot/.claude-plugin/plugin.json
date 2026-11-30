@@ -1,0 +1,11 @@
+{
+  "name": "cloudpilot",
+  "displayName": "CloudPilot",
+  "version": "1.0.0",
+  "description": "Deploy the current project to your own Google Cloud (Cloud Run) with CloudPilot. Plans, costs and secrets are approved in the CloudPilot app.",
+  "author": { "name": "CloudPilot", "url": "https://cloud-pilot.net" },
+  "homepage": "https://cloud-pilot.net",
+  "repository": "https://github.com/Praga33/cloudpilot-claude",
+  "license": "MIT",
+  "keywords": ["deploy", "google-cloud", "cloud-run", "hosting"]
+}
